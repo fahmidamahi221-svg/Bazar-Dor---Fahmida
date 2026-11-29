@@ -5,7 +5,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-// ইংরেজি সংখ্যাকে বাংলায় রূপান্তর করার সেফ ফাংশন
+
 export function toBanglaNumber(num: number | string | undefined | null): string {
   if (num === undefined || num === null || isNaN(Number(num))) return "০";
   
@@ -19,7 +19,7 @@ export function toBanglaNumber(num: number | string | undefined | null): string 
   );
 }
 
-// দাম ফরম্যাট করার জন্য একদম সেফ ফাংশন
+
 export function formatPrice(amount: number | string | undefined | null): string {
   if (amount === undefined || amount === null) return "০ টাকা";
   
